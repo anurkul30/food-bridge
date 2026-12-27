@@ -1,0 +1,7 @@
+streamlit
+supabase
+qrcode
+pillow
+opencv-python-headless
+numpy
+tzdata
